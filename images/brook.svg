@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Original stylized "Brook"-inspired skeleton musician SVG.
+  Created as an original, non-photoreal, non-copyrighted artwork for local use.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1b2747"/>
+      <stop offset="100%" stop-color="#2a0a42"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="50%" cy="30%" r="60%">
+      <stop offset="0%" stop-color="#9ff3ff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ff8bd4" stop-opacity="0.15"/>
+    </radialGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feBlend in="SourceGraphic" in2="b" mode="screen"/>
+    </filter>
+  </defs>
+
+  <!-- background -->
+  <rect width="100%" height="100%" fill="url(#g1)" />
+
+  <!-- soft glow behind the skeleton -->
+  <ellipse cx="400" cy="220" rx="220" ry="140" fill="url(#g2)" opacity="0.9" filter="url(#soft)"/>
+
+  <!-- skeleton head -->
+  <g id="skeleton" transform="translate(0,40)">
+    <ellipse cx="400" cy="220" rx="86" ry="98" fill="#fff9" stroke="#fff" stroke-width="6"/>
+    <!-- eyes -->
+    <circle cx="370" cy="210" r="12" fill="#041017"/>
+    <circle cx="430" cy="210" r="12" fill="#041017"/>
+    <!-- mouth lines -->
+    <g stroke="#041017" stroke-width="4" stroke-linecap="round" fill="none">
+      <path d="M360 250 q20 14 40 0" />
+      <path d="M360 258 q20 14 40 0" opacity="0.6" />
+    </g>
+
+    <!-- top hat (pirate-ish) -->
+    <g transform="translate(0,-40)">
+      <rect x="334" y="120" rx="12" ry="12" width="132" height="40" fill="#041017" opacity="0.96"/>
+      <rect x="362" y="88" rx="18" ry="18" width="76" height="44" fill="#081022" stroke="#8fe4ff" stroke-width="3"/>
+    </g>
+
+    <!-- body / coat -->
+    <path d="M320 300 q80 140 160 0" fill="#081022" stroke="#8fe4ff" stroke-width="3" opacity="0.98"/>
+
+    <!-- ribs / vest lines -->
+    <g stroke="#8fe4ff" stroke-width="2.2" opacity="0.9" stroke-linecap="round" transform="translate(0,8)">
+      <path d="M360 320 q20 50 80 0"/>
+      <path d="M360 340 q20 40 80 0" opacity="0.6"/>
+    </g>
+
+    <!-- left hand holding a cane (musical staff-style cane) -->
+    <g transform="translate(0,18)">
+      <path d="M290 360 q-30 40 -20 90" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <rect x="268" y="430" width="18" height="46" rx="6" ry="6" fill="#041017" stroke="#ff7bd6" stroke-width="3"/>
+    </g>
+
+    <!-- right hand holding a violin-bow-like cane with a little skull charm -->
+    <g transform="translate(0,18)">
+      <path d="M510 360 q40 40 50 86" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <rect x="538" y="428" width="18" height="46" rx="6" ry="6" fill="#041017" stroke="#8fe4ff" stroke-width="3"/>
+      <circle cx="556" cy="460" r="10" fill="#fff" stroke="#041017" stroke-width="2"/>
+    </g>
+
+    <!-- small musical notes floating -->
+    <g fill="#fff" stroke="#041017" stroke-width="1" transform="translate(0,-12)">
+      <path d="M490 140 q6 -10 14 -6 l0 38 a6 6 0 0 1 -6 6 l-8 0 a6 6 0 0 1 -6 -6 z" fill="#ff7bd6" opacity="0.95"/>
+      <path d="M540 120 q5 -8 12 -4 l0 28 a5 5 0 0 1 -5 5 l-6 0 a5 5 0 0 1 -5 -5 z" fill="#8fe4ff" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- footer: a stylized banner text -->
+  <g transform="translate(0,0)">
+    <text x="400" y="740" text-anchor="middle" fill="#cfe" font-family="Pirata One, serif" font-size="36">Soul King Brook — (fan theme)</text>
+  </g>
+</svg>
